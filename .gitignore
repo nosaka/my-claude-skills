@@ -2,3 +2,8 @@
 __pycache__/
 node_modules/
 skills/*-workspace/
+
+# IDE
+.idea/
+*.iml
+.vscode/
