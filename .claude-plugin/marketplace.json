@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "nosaka-personal",
+  "description": "Personal Claude Code plugins for nosaka",
+  "owner": {
+    "name": "nosaka"
+  },
+  "plugins": [
+    {
+      "name": "my-claude-skills",
+      "source": "./",
+      "description": "Personal skills",
+      "version": "0.1.0",
+      "author": {
+        "name": "nosaka"
+      },
+      "strict": false
+    }
+  ]
+}
