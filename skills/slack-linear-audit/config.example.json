@@ -8,7 +8,7 @@
     "team": "",
     "project": ""
   },
-  "allowPrivateChannelTranscription": false,
+  "allowPrivateChannelTranscription": true,
   "detection": {
     "minRoundTrips": 2
   }
