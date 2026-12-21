@@ -7,3 +7,6 @@ skills/*-workspace/
 .idea/
 *.iml
 .vscode/
+
+# Local config (skills)
+skills/*/config.local.json

@@ -1,0 +1,15 @@
+{
+  "slack": {
+    "workspace": "",
+    "userId": "",
+    "excludeChannels": []
+  },
+  "linear": {
+    "team": "",
+    "project": ""
+  },
+  "allowPrivateChannelTranscription": false,
+  "detection": {
+    "minRoundTrips": 2
+  }
+}
