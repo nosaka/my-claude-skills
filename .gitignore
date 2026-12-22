@@ -10,3 +10,4 @@ skills/*-workspace/
 
 # Local config (skills)
 skills/*/config.local.json
+skills/*/learned.local.md
